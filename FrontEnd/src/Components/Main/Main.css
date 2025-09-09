@@ -1,0 +1,52 @@
+.info {
+  display: flex;
+  justify-content: space-between;
+}
+
+.textoinfo {
+  width: 60%;
+}
+
+.imginfo {
+  width: 50%; 
+  padding-top: 100px;
+  display: flex;
+  justify-content: center;
+  padding-bottom: 50px;
+}
+
+.imginfo img {
+  width: 70%;   
+  height: auto;
+}
+
+div.textoinfo h1 {
+  font-size: 50px;
+  padding-top: 100px;
+  padding-left: 100px;
+  padding-bottom: 30px;
+  color: #4B2E2E;
+}
+
+div.textoinfo h2 {
+  font-size: 30px;
+  padding-left: 100px;
+  color: #53382e;
+  padding-top: 30px;
+}
+
+div.textoinfo h3 {
+  font-size: 17px;
+  padding-left: 100px;
+  padding-top: 20px;
+  padding-bottom: 30px;
+  color: #f5f5f5;
+}
+
+
+.intropro{
+  font-size: 18px;
+  text-align: center;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  color: #53382e;
+}

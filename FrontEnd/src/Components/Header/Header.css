@@ -1,0 +1,84 @@
+.Encabezado {
+  display: flex;
+  justify-content: space-between;
+  height: 80px;
+  background: rgba(40, 26, 13, 0.9); /* marrón oscuro semitransparente */
+}
+
+.Encabezado img {
+  width: 80px;
+  height: 78px;
+  margin-left: 50px;
+}
+
+.Encabezado img:hover {
+  filter: drop-shadow(1px 1px 1px #4e342e);
+  transform: scale(0.9);
+}
+
+.menu {
+  margin-right: 15px;
+  line-height: 70px;
+}
+
+.menu a {
+  margin-right: 15px;
+  font-size: 20px;
+  color: #f5e6d3; /* beige claro */
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.menu a:hover {
+  padding: 10px 15px;
+  border-radius: 10px;
+  background: #8d6e63; /* marrón medio */
+  color: #fffbea;
+}
+
+.btn {
+  padding: 12px 18px;
+  border-radius: 10px;
+  background: #a1887f;
+  color: #fffbea !important;
+}
+
+.carrito-icono {
+  position: relative;
+  cursor: pointer;
+  color: #f5e6d3;
+  margin: 28px 50px;
+  width: 30px;
+}
+
+.contador {
+  background: #d84315;
+  color: white;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 50%;
+  position: absolute;
+  top: -8px;
+  right: -10px;
+}
+
+.mini-carrito {
+  display: none;
+  position: absolute;
+  right: 0;
+  top: 30px;
+  background: #fffbea;
+  color: #3e2723;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  width: 200px;
+  z-index: 100;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.mini-carrito ul {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0;
+}
